@@ -1,0 +1,57 @@
+brand,line,from_year,to_year,from_eur,to_eur,change_eur_pct,from_usd,to_usd,change_pct,from_source,to_source,ipc_calzado_change_pct,ipc_general_change_pct,releases
+Nike,Air Force 1 '07,2019,2025,80,102,27,90,115,28,list,list,10,22,149
+Jordan,Air Jordan 1 Low,2019,2025,80,102,27,90,115,28,catalogue,catalogue,10,22,104
+Nike,Air Max 1,2019,2025,98,124,26,110,140,27,catalogue,catalogue,10,22,91
+New Balance,990v3,2019,2023,147,185,25,165,200,21,list,catalogue,9,15,34
+Nike,Pegasus,2019,2025,107,133,24,120,150,25,catalogue,catalogue,10,22,513
+adidas,Gazelle,2019,2025,71,88,24,80,100,25,list,list,10,22,150
+adidas,Superstar,2019,2025,71,88,24,80,100,25,list,catalogue,10,22,420
+adidas,Stan Smith,2019,2025,71,88,24,80,100,25,list,list,10,22,246
+New Balance,574,2019,2025,71,88,24,79.99,99.99,25,list,list,10,22,465
+Nike,Air Max 90,2019,2025,98,119,22,110,135,23,catalogue,list,10,22,324
+New Balance,2002R,2020,2025,105,128,22,120,145,21,list,list,9,22,156
+HOKA,Clifton,2021,2025,110,133,21,130,150,15,catalogue,catalogue,8,18,67
+Jordan,Air Jordan 1 Mid,2019,2024,98,115,18,110,125,14,catalogue,catalogue,10,19,80
+Converse,Chuck Taylor All Star Hi,2019,2025,49,58,17,55,65,18,list,catalogue,10,22,373
+Reebok,Classic Leather,2019,2024,67,79,17,75,85,13,catalogue,catalogue,10,19,244
+New Balance,327,2020,2024,79,92,17,90,100,11,catalogue,catalogue,9,19,243
+ASICS,Gel-1130,2022,2025,76,88,16,80,100,25,catalogue,catalogue,4,9,68
+Crocs,Classic Clog,2019,2025,54,62,16,60,70,17,catalogue,catalogue,10,22,304
+Nike,Dunk Low,2020,2025,88,102,16,100,115,15,catalogue,catalogue,9,22,117
+adidas,Forum Low,2021,2025,76,88,16,90,100,11,catalogue,catalogue,8,18,178
+Nike,Air Max 95,2019,2025,143,164,15,160,185,16,catalogue,catalogue,10,22,180
+Jordan,Air Jordan 1 High OG,2019,2025,143,164,15,160,185,16,list,list,10,22,43
+adidas,Campus 00s,2022,2025,85,97,14,90,110,22,catalogue,catalogue,4,9,108
+Nike,Air Max 97,2019,2024,143,162,13,160,175,9,catalogue,list,10,19,154
+Jordan,Air Jordan 3,2020,2025,166,186,12,190,210,11,list,list,9,22,24
+ASICS,Gel-Kayano 14,2021,2025,118,133,12,140,150,7,list,list,8,18,85
+Nike,Air Max Plus,2019,2025,143,159,11,160,180,13,catalogue,catalogue,10,22,200
+HOKA,Bondi,2020,2025,131,146,11,150,165,10,catalogue,catalogue,9,22,59
+Puma,Suede Classic,2019,2024,58,65,11,65,70,8,list,list,10,19,73
+Converse,Chuck 70 Low,2021,2025,68,75,11,80,85,6,catalogue,catalogue,8,18,86
+adidas,Yeezy Boost 350 V2,2019,2022,197,218,11,220,230,5,catalogue,list,5,11,77
+adidas,Samba OG,2019,2025,80,88,10,90,100,11,catalogue,catalogue,10,22,124
+Nike,Cortez,2019,2024,76,83,10,85,90,6,catalogue,list,10,19,38
+Jordan,Air Jordan 4,2019,2025,179,195,9,200,220,10,list,list,10,22,61
+Vans,Authentic,2019,2025,45,49,9,50,55,10,list,list,10,22,144
+Onitsuka Tiger,Mexico 66,2021,2024,101,111,9,120,120,0,catalogue,catalogue,8,15,128
+ASICS,Gel-Nimbus,2020,2025,131,142,8,150,160,7,catalogue,catalogue,9,22,123
+Vans,Old Skool,2019,2025,58,62,7,65,70,8,list,catalogue,10,22,342
+Vans,Classic Slip-On,2019,2025,58,62,7,65,70,8,catalogue,catalogue,10,22,280
+Nike,Air Max 270,2019,2025,134,142,6,150,160,7,catalogue,catalogue,10,22,95
+Jordan,Air Jordan 11,2019,2025,197,208,6,220,235,7,list,list,10,22,14
+Vans,Sk8-Hi,2019,2025,63,66,6,70,75,7,catalogue,catalogue,10,22,214
+Converse,Chuck 70 Hi,2019,2025,76,80,5,85,90,6,list,list,10,22,559
+Puma,Speedcat,2022,2025,85,88,4,90,100,11,catalogue,catalogue,4,9,46
+Nike,Blazer Mid '77,2019,2025,89,93,4,100,105,5,list,list,10,22,146
+adidas,NMD R1,2019,2024,116,120,3,130,130,0,catalogue,catalogue,10,19,266
+Under Armour,Curry,2019,2024,116,120,3,130,130,0,catalogue,catalogue,10,19,94
+Nike,LeBron,2019,2025,165,168,2,185,190,3,catalogue,catalogue,10,22,300
+ASICS,Gel-Kayano,2019,2025,143,146,2,160,165,3,catalogue,catalogue,10,22,171
+New Balance,550,2020,2025,96,97,1,110,110,0,list,list,9,22,99
+New Balance,530,2020,2025,88,88,1,100,99.99,0,catalogue,list,9,22,109
+Nike,KD,2019,2025,134,133,-1,150,150,0,catalogue,catalogue,10,22,317
+adidas,Ultraboost,2019,2025,161,159,-1,180,180,0,catalogue,catalogue,10,22,893
+Salomon,XT-6,2021,2025,161,159,-1,190,180,-5,list,list,8,18,87
+New Balance,990v6,2022,2025,190,177,-7,200,200,0,list,list,4,9,39
+New Balance,9060,2022,2025,142,133,-7,149.99,150,0,list,catalogue,4,9,112
