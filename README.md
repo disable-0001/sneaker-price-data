@@ -178,4 +178,6 @@ The data is available under [CC BY 4.0](https://creativecommons.org/licenses/by/
 
 > HYPEIBIZA, "Black Friday 2026: the tags promised 30%, the real saving was 12%", 1 December 2026, https://hypeibiza.com/en/data/black-friday-2026
 
+The December 2026 edition of these files is archived on Zenodo: https://doi.org/10.5281/zenodo.25612021
+
 Questions and corrections: open an issue or write to hello@hypeibiza.com.
