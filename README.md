@@ -1,7 +1,7 @@
 # Sneaker price data for Europe
 
 Open tables on sneaker prices in European online shops: real discounts, price gaps between shops, price changes, resale premiums and launch prices.
-[HYPEIBIZA](https://hypeibiza.com/en/data), a price comparison site for sneakers, publishes the studies and maintains this repository.
+[HYPEIBIZA](https://hypeibiza.com/data), a price comparison site for sneakers, publishes the studies and maintains this repository.
 
 Each table is a CSV file in UTF-8 with a header row. The tables hold results per shop, brand, country or period. They do not hold the raw price records.
 
@@ -32,7 +32,7 @@ df = pd.read_csv(url)
 
 **Christmas 2026 prices after Black Friday** (17 December 2026). 61,715 trainers that were on sale on Black Friday, measured again on 16 December at the same shop: 48% cost more, 18% cost less and 35% cost the same.
 
-Method and charts: https://hypeibiza.com/en/data/christmas-2026
+Method and charts: https://hypeibiza.com/data/christmas-2026
 
 | File | Rows | Columns |
 |---|---|---|
@@ -49,7 +49,7 @@ Method and charts: https://hypeibiza.com/en/data/christmas-2026
 
 **Real Black Friday 2026 discounts** (1 December 2026). 66,791 trainers with a crossed-out price: the tag promised a median reduction of 30%, and the real saving against the October price was 12%.
 
-Method and charts: https://hypeibiza.com/en/data/black-friday-2026
+Method and charts: https://hypeibiza.com/data/black-friday-2026
 
 ![Promised and real Black Friday 2026 reduction for 15 sneaker brands. Crocs: 21% promised, 20% real. adidas: 35% and 15%. Nike: 30% and 13%. Salomon: 24% and 0%.](notebooks/black-friday-2026-brands.png)
 
@@ -68,7 +68,7 @@ The notebook [Were Black Friday 2026 sneaker discounts real?](notebooks/black-fr
 
 **Resale premium over the list price** (29 November 2026). The typical premium of a resale pair over the US list price fell from 33% in 2022 to 12% in 2025. The 2021 figure (62%) is an estimate.
 
-Method and charts: https://hypeibiza.com/en/data/resale-prices
+Method and charts: https://hypeibiza.com/data/resale-prices
 
 | File | Rows | Columns |
 |---|---|---|
@@ -80,7 +80,7 @@ Method and charts: https://hypeibiza.com/en/data/resale-prices
 
 **The lowest price and your size** (26 November 2026). 4,202 trainers at two or more shops: for 31.5% of them, the lowest price does not hold in men's EU 42 or women's EU 39. In that size the best offer costs a median 15.03 EUR more.
 
-Method and charts: https://hypeibiza.com/en/data/size-price
+Method and charts: https://hypeibiza.com/data/size-price
 
 | File | Rows | Columns |
 |---|---|---|
@@ -95,7 +95,7 @@ Method and charts: https://hypeibiza.com/en/data/size-price
 
 **Price movement over 30 and 90 days** (11 November 2026). 39,129 trainers at the same shop after 90 days: 40% fell in price by 1% or more, 38% rose and 22% held.
 
-Method and charts: https://hypeibiza.com/en/data/price-movement
+Method and charts: https://hypeibiza.com/data/price-movement
 
 | File | Rows | Columns |
 |---|---|---|
@@ -107,7 +107,7 @@ Method and charts: https://hypeibiza.com/en/data/price-movement
 
 **Launch prices since 2019** (5 November 2026). 56 trainer lines and 16,823 releases: a trainer in this basket launches 13% dearer in euros than in 2019. The table compares this with the consumer price index of INE.
 
-Method and charts: https://hypeibiza.com/en/data/launch-price
+Method and charts: https://hypeibiza.com/data/launch-price
 
 | File | Rows | Columns |
 |---|---|---|
@@ -121,7 +121,7 @@ Method and charts: https://hypeibiza.com/en/data/launch-price
 
 **Price gap between shops** (27 October 2026). 20,432 trainers at three or more shops: the dearest shop asks a median 38% more than the cheapest.
 
-Method and charts: https://hypeibiza.com/en/data/price-spread
+Method and charts: https://hypeibiza.com/data/price-spread
 
 | File | Rows | Columns |
 |---|---|---|
@@ -135,7 +135,7 @@ Method and charts: https://hypeibiza.com/en/data/price-spread
 
 **Which shop is the cheapest** (27 October 2026). 607,612 daily comparisons of 46,288 products: the most frequent winner has the lowest price in 9.6% of them.
 
-Method and charts: https://hypeibiza.com/en/data/cheapest-shop
+Method and charts: https://hypeibiza.com/data/cheapest-shop
 
 | File | Rows | Columns |
 |---|---|---|
@@ -148,7 +148,7 @@ Method and charts: https://hypeibiza.com/en/data/cheapest-shop
 
 **Crossed-out prices before Black Friday** (27 October 2026). 68,413 reduced trainers: in 30% of cases the same shop sold the trainer for less in the 30 days before.
 
-Method and charts: https://hypeibiza.com/en/data/black-friday
+Method and charts: https://hypeibiza.com/data/black-friday
 
 | File | Rows | Columns |
 |---|---|---|
@@ -160,7 +160,7 @@ Method and charts: https://hypeibiza.com/en/data/black-friday
 
 **Delivery to the Spanish islands** (27 October 2026). 57 shops deliver to Spain. 10 of them say in writing that they deliver to the Canary Islands, and 22 exclude them.
 
-Method and charts: https://hypeibiza.com/en/data/delivery
+Method and charts: https://hypeibiza.com/data/delivery
 
 | File | Rows | Columns |
 |---|---|---|
@@ -169,18 +169,22 @@ Method and charts: https://hypeibiza.com/en/data/delivery
 | [by_status.csv](delivery/by_status.csv) | 3 | `status`, `shops` |
 | [islands_review.csv](delivery/islands_review.csv) | 35 | `shop`, `canarias`, `baleares`, `ceuta`, `melilla`, `named_in_text`, `coded`, `why` |
 
+## Related data
+
+- [sneaker-size-charts](https://github.com/disable-0001/sneaker-size-charts): EU, US and UK size conversion tables for 15 sneaker brands.
+
 ## Limits
 
 - The studies on shop prices describe the shops that HYPEIBIZA compares on the date of the study. They do not describe the full market.
 - The studies on resale premiums and launch prices use US list prices.
 - Each study is a fixed edition. New editions get a new folder, and old figures do not change.
-- The rules for the measurements are on the [methodology page](https://hypeibiza.com/en/data/methodology).
+- The rules for the measurements are on the [methodology page](https://hypeibiza.com/data/methodology).
 
 ## Licence and citation
 
 The data is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can use it, also for commercial work, if you name the source with a link.
 
-> HYPEIBIZA, "Black Friday 2026: the tags promised 30%, the real saving was 12%", 1 December 2026, https://hypeibiza.com/en/data/black-friday-2026
+> HYPEIBIZA, "Black Friday 2026: the tags promised 30%, the real saving was 12%", 1 December 2026, https://hypeibiza.com/data/black-friday-2026
 
 The December 2026 edition of these files is archived on Zenodo: https://doi.org/10.5281/zenodo.25612021
 
