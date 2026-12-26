@@ -51,6 +51,10 @@ Method and charts: https://hypeibiza.com/en/data/christmas-2026
 
 Method and charts: https://hypeibiza.com/en/data/black-friday-2026
 
+![Promised and real Black Friday 2026 reduction for 15 sneaker brands. Crocs: 21% promised, 20% real. adidas: 35% and 15%. Nike: 30% and 13%. Salomon: 24% and 0%.](notebooks/black-friday-2026-brands.png)
+
+The notebook [Were Black Friday 2026 sneaker discounts real?](notebooks/black-friday-2026.ipynb) reads the tables with pandas and draws this chart, a control day without a campaign and the prices on 16 December.
+
 | File | Rows | Columns |
 |---|---|---|
 | [by_brand.csv](black-friday-2026/by_brand.csv) | 15 | `brand`, `n`, `promised_med`, `real_med`, `new_low`, `below_med`, `at_med`, `dearer`, `real5` |
