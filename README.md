@@ -18,6 +18,8 @@ Each table is a CSV file in UTF-8 with a header row. The tables hold results per
 | [Crossed-out prices before Black Friday](#black-friday) | 27 October 2026 | 3 |
 | [Delivery to the Spanish islands](#delivery) | 27 October 2026 | 4 |
 
+Check a price yourself: the [real discount calculator](https://disable-0001.github.io/real-discount-checker/) compares a sale price with the earlier prices of the product ([Español](https://disable-0001.github.io/real-discount-checker/es/), [Português](https://disable-0001.github.io/real-discount-checker/pt/), [Français](https://disable-0001.github.io/real-discount-checker/fr/), [Deutsch](https://disable-0001.github.io/real-discount-checker/de/)).
+
 ## Use the data
 
 ```python
