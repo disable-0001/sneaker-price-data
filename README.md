@@ -171,6 +171,7 @@ Method and charts: https://hypeibiza.com/data/delivery
 
 ## Related data
 
+- [tiendas-zapatillas-envio-devoluciones](https://github.com/disable-0001/tiendas-zapatillas-envio-devoluciones): delivery costs, free delivery, returns and delivery to the Balearic and Canary Islands of 71 sneaker shops in Spain.
 - [sneaker-size-charts](https://github.com/disable-0001/sneaker-size-charts): EU, US and UK size conversion tables for 15 sneaker brands.
 
 ## Limits
