@@ -3,6 +3,8 @@
 Open tables on sneaker prices in European online shops: real discounts, price gaps between shops, price changes, resale premiums and launch prices.
 [HYPEIBIZA](https://hypeibiza.com/data), a price comparison site for sneakers, publishes the studies and maintains this repository.
 
+**Look up a brand or model:** [Wait or buy now?](https://disable-0001.github.io/sneaker-price-data/) shows how often its prices fell or rose after 30 and 90 days. Also in [Spanish](https://disable-0001.github.io/sneaker-price-data/es/), [French](https://disable-0001.github.io/sneaker-price-data/fr/) and [German](https://disable-0001.github.io/sneaker-price-data/de/). `node build.mjs` writes this page from the tables.
+
 Each table is a CSV file in UTF-8 with a header row. The tables hold results per shop, brand, country or period. They do not hold the raw price records.
 
 | Study | Measured or published | Tables |
