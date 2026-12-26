@@ -5,6 +5,8 @@ Open tables on sneaker prices in European online shops: real discounts, price ga
 
 **Look up a brand or model:** [Wait or buy now?](https://disable-0001.github.io/sneaker-price-data/) shows how often its prices fell or rose after 30 and 90 days. Also in [Spanish](https://disable-0001.github.io/sneaker-price-data/es/), [French](https://disable-0001.github.io/sneaker-price-data/fr/) and [German](https://disable-0001.github.io/sneaker-price-data/de/). `node build.mjs` writes this page from the tables.
 
+More pages from the same tables, each in four languages: [launch price by model since 2019](https://disable-0001.github.io/sneaker-price-data/launch-price/) and [which sneaker shop is the cheapest](https://disable-0001.github.io/sneaker-price-data/cheapest-shop/).
+
 Each table is a CSV file in UTF-8 with a header row. The tables hold results per shop, brand, country or period. They do not hold the raw price records.
 
 | Study | Measured or published | Tables |
